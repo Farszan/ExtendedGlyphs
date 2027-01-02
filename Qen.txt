@@ -448,3 +448,13 @@ uf01be;farszanov_qen-uf01be
 uf01bf;farszanov_qen-uf01bf
 uf01c0;farszanov_qen-uf01c0
 uf01c1;farszanov_qen-uf01c1
+uf01c2;farszanov_qen-uf01c2
+uf01c3;farszanov_qen-uf01c3
+uf01c4;farszanov_qen-uf01c4
+uf01c5;farszanov_qen-uf01c5
+uf01c6;farszanov_qen-uf01c6
+uf01c7;farszanov_qen-uf01c7
+uf01c8;farszanov_qen-uf01c8
+uf01c9;farszanov_qen-uf01c9
+uf01ca;farszanov_qen-uf01ca
+uf01cb;farszanov_qen-uf01cb
